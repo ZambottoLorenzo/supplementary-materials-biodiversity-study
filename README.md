@@ -20,12 +20,9 @@ This repository contains supplementary artifacts, telemetry analyses, survey ins
 
 ## 🎮 Playable game executable builds
 
-Standalone playable builds for Windows, macOS, and Linux are host under the **[Releases Section](../../releases)** of this repository (Release: `Game Builds` / Tag: `demo`).
+> **Note for Peer Reviewers:** To preserve double-blind anonymity, the playable game build is temporarily withheld during the evaluation period. All files and build downloads will be made publicly available in the camera-ready release upon acceptance.
 
-For the anonymized peer review the alternative links are:
-* **Windows version:** https://drive.google.com/uc?export=download&id=13l32PycS9TPtvVD8dyHd_1abtjL4tTRd
-* **Mac version:** https://drive.google.com/uc?export=download&id=1FUkH4obnQAPyf4xVDdTWEssBrmhc9ZZO
-* **Linux version:** https://drive.google.com/uc?export=download&id=1q9YAZP3sYACvyf1WtGwExyYsjxaH4LOv
+Standalone playable builds for Windows, macOS, and Linux are host under the **[Releases Section](../../releases)** of this repository (Release: `Game Builds` / Tag: `demo`).
 
 ### Quick start instructions
 1. Navigate to **Releases** on the right sidebar and download the appropriate package for your system (`.zip`).
