@@ -12,9 +12,9 @@ This repository contains supplementary artifacts, telemetry analyses, survey ins
   * **Post-Game Evaluation Survey:** Knowledge post-test, Mini Player Experience Inventory (MiniPXI), EGameFlow Knowledge Improvement subscale, educational takeaway questions, conditional AI perception subscale, and qualitative feedback prompts.
 
 ### 2. Telemetry and data analyses
-* **[`Finished Telemetry Files Analysis.pdf`](./Finished%20Telemetry%20Files%20Analysis.pdf):** Detailed statistical breakdown and visualization of telemetry logs for participants who completed the game playthrough.
-* **[`Game Incomplete Telemetry Files Analysis.pdf`](./Game%20Incomplete%20Telemetry%20Files%20Analysis.pdf):** Telemetry data records for participants who completed the tutorial but did not finish the main game.
-* **[`Tutorial Incomplete Telemetry Files Analysis.pdf`](./Tutorial%20Incomplete%20Telemetry%20Files%20Analysis.pdf):** Telemetry data records for participants who dropped off during the tutorial phase without completing it.
+* **[`Finished Telemetry Files Analysis.pdf`](./Telemetry_Files/Finished%20Telemetry%20Files%20Analysis.pdf):** Detailed statistical breakdown and visualization of telemetry logs for participants who completed the game playthrough.
+* **[`Game Incomplete Telemetry Files Analysis.pdf`](./Telemetry_Files/Game%20Incomplete%20Telemetry%20Files%20Analysis.pdf):** Telemetry data records for participants who completed the tutorial but did not finish the main game.
+* **[`Tutorial Incomplete Telemetry Files Analysis.pdf`](./Telemetry_Files/Tutorial%20Incomplete%20Telemetry%20Files%20Analysis.pdf):** Telemetry data records for participants who dropped off during the tutorial phase without completing it.
 
 ---
 
