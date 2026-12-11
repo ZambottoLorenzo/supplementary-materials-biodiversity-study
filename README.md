@@ -7,7 +7,7 @@ This repository contains supplementary artifacts, telemetry analyses, survey ins
 ## Repository contents
 
 ### 1. Evaluation instruments and questionnaires
-* **[`questionnaires.md`](./questionnaires.md):** Complete transcript of all participant instruments administered during the study:
+* **[`questionnaire.md`](./questionnaire.md):** Complete transcript of all participant instruments administered during the study:
   * **Pre-Game Baseline Survey:** Demographics, video game experience, geographic residence (Trentino / Outside), site familiarity (Lago di Toblino), and baseline species/habitat knowledge items.
   * **Post-Game Evaluation Survey:** Knowledge post-test, Mini Player Experience Inventory (MiniPXI), EGameFlow Knowledge Improvement subscale, educational takeaway questions, conditional AI perception subscale, and qualitative feedback prompts.
 
