@@ -20,8 +20,6 @@ This repository contains supplementary artifacts, telemetry analyses, survey ins
 
 ## 🎮 Playable game executable builds
 
-> **Note for Peer Reviewers:** To preserve double-blind anonymity, the playable game build is temporarily withheld during the evaluation period. All files and build downloads will be made publicly available in the camera-ready release upon acceptance.
-
 Standalone playable builds for Windows, macOS, and Linux are host under the **[Releases Section](../../releases)** of this repository (Release: `Game Builds` / Tag: `demo`).
 
 ### Quick start instructions
